@@ -1,7 +1,7 @@
 # Hidden Markov Model (HMM) - Baum-Welch Implementation
 
-**Name:** [MUHAMMED JIYAD U]
-**University Registration Number:** [LTCR24CS074]  
+**Name:** MUHAMMED JIYAD U
+**University Registration Number:** LTCR24CS074
 
 ## Overview
 This repository contains a visual implementation of a Hidden Markov Model trained using the Baum-Welch algorithm. It features a web-based UI built with Streamlit, where users can define an observation sequence, specify the number of hidden states, and visually generate the corresponding State-Transition Diagram.
